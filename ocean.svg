@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 324" width="420" height="324">
+<title>Ocean-Eye · Cyclone research</title>
+<defs>
+<linearGradient id="bg" x2="0.85" y2="1"><stop stop-color="#0b353f"/><stop offset="1" stop-color="#0a101d"/></linearGradient>
+<clipPath id="top"><rect width="420" height="192" rx="18"/></clipPath>
+</defs>
+<rect width="420" height="324" rx="18" fill="url(#bg)"/>
+<g clip-path="url(#top)" fill="none" stroke="#62e2d1" stroke-width="2">
+<g transform="translate(210 96)"><path transform="rotate(0)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(11.612903225806452)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(23.225806451612904)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(34.83870967741935)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(46.45161290322581)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(58.064516129032256)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(69.6774193548387)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(81.29032258064517)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(92.90322580645162)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(104.51612903225806)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(116.12903225806451)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(127.74193548387096)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(139.3548387096774)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(150.96774193548387)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(162.58064516129033)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(174.19354838709677)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(185.80645161290323)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(197.41935483870967)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(209.03225806451613)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(220.6451612903226)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(232.25806451612902)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(243.8709677419355)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(255.48387096774192)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(267.0967741935484)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(278.7096774193548)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(290.3225806451613)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(301.93548387096774)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(313.5483870967742)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(325.16129032258067)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(336.7741935483871)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><path transform="rotate(348.38709677419354)" d="M20 0 Q70 -16 69 -85 T-24 -180"/><circle r="9" fill="#62e2d1"/></g>
+</g>
+<path d="M28 194H392" stroke="#62e2d1" opacity=".4"/>
+<g font-family="Arial, sans-serif">
+<text x="26" y="248" fill="#fffdf7" font-size="36" font-weight="bold" letter-spacing="-1">Ocean-Eye</text>
+<text x="27" y="291" fill="#62e2d1" font-size="26">Cyclone research</text>
+</g>
+<path d="M362 249l24 -24m-22 0h22v22" fill="none" stroke="#62e2d1" stroke-width="4"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 324" width="420" height="324">
+<title>Ghost Cam · Instant film for the web</title>
+<defs>
+<linearGradient id="bg" x2="0.85" y2="1"><stop stop-color="#482816"/><stop offset="1" stop-color="#0a101d"/></linearGradient>
+<clipPath id="top"><rect width="420" height="192" rx="18"/></clipPath>
+</defs>
+<rect width="420" height="324" rx="18" fill="url(#bg)"/>
+<g clip-path="url(#top)" fill="none" stroke="#ffc661" stroke-width="2">
+<g transform="translate(210 96)"><g transform="rotate(-10)" stroke-width="4"><rect x="-80" y="-52" width="160" height="110" rx="16"/><path d="M-80 -17H80 M-54 -52v-14h31v14M-70 19H-47M47 19H70"/><circle r="41" cy="9" fill="#261b18"/><circle r="32" cy="9"/><rect x="28" y="-43" width="37" height="16" rx="4"/><path fill="#ffc661" d="M-19 25v-19a19 19 0 0 1 38 0v19l-10 -6 -9 6 -9 -6z"/><path stroke="#261b18" d="M-7 4v4 M7 4v4"/></g></g>
+</g>
+<path d="M28 194H392" stroke="#ffc661" opacity=".4"/>
+<g font-family="Arial, sans-serif">
+<text x="26" y="248" fill="#fffdf7" font-size="36" font-weight="bold" letter-spacing="-1">Ghost Cam</text>
+<text x="27" y="291" fill="#ffc661" font-size="26">Instant film for the web</text>
+</g>
+<path d="M362 249l24 -24m-22 0h22v22" fill="none" stroke="#ffc661" stroke-width="4"/>
+</svg>
